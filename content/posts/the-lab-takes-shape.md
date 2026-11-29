@@ -14,7 +14,7 @@ After [transitioning]() to an official Lab at [LF Decentralized Trust](), we’v
 
 - A visual identity was created with a restrained look & feel. It has a bright logo, constructed with basic geometric shapes and primary colors.
 
-<img src="../static/logo.png" width="256">
+<img src="https://raw.githubusercontent.com/Accountable-Impact-Commons/accountable-impact-commons.github.io/refs/heads/main/static/logo.png" width="256">
 
 - We then launched a  website for the Lab: https://accountableimpactcommons.org/
 
