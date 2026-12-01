@@ -6,8 +6,6 @@ tags: [update]
 draft: false
 ---
 
-# The Lab Takes Shape
-
 After [transitioning](https://accountableimpactcommons.org/posts/2026-09-26-aia-becomes-an-lfdt-lab) to an official Lab at [LF Decentralized Trust](https://www.lfdecentralizedtrust.org/), we’ve established some fundamental infrastructure:
 
 - In September we registered the `accountableimpactcommons.org` domain.
