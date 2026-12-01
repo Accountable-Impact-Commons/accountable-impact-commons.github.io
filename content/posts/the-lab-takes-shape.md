@@ -12,11 +12,11 @@ After [transitioning](https://accountableimpactcommons.org/posts/2026-09-26-aia-
 
 - In September we registered the `accountableimpactcommons.org` domain.
 
-- A visual identity was created with a restrained look & feel. It has a bright logo, constructed with basic geometric shapes and primary colors:
+- A visual identity was created with a minimal look & feel. It has a bright logo, constructed with basic geometric shapes and primary colors:
 
 <img src="https://raw.githubusercontent.com/Accountable-Impact-Commons/accountable-impact-commons.github.io/refs/heads/main/static/logo.png" width="256" height="256">
 
-- We then launched a  website for the Lab: [https://accountableimpactcommons.org/](https://accountableimpactcommons.org/)
+- We then launched a website for the Lab: [https://accountableimpactcommons.org/](https://accountableimpactcommons.org/)
 
 The website is just a start but contains useful content. There’s information about the [ontology resources](https://accountableimpactcommons.org/ontologies/), a [blog](https://accountableimpactcommons.org/posts/), and an [About](https://accountableimpactcommons.org/about/) page with credits and contact information.
 
