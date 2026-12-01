@@ -3,7 +3,7 @@ title: "The Lab Takes Shape"
 date: 2026-12-01
 summary: "Update about steps being taken at the Lab."
 tags: [update]
-draft: true
+draft: false
 ---
 
 # The Lab Takes Shape
